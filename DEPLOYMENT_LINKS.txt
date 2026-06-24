@@ -1,0 +1,5 @@
+GitHub Repository:
+https://github.com/HABIBMBALLO/checkpoint_ecommerce
+
+Deployed App (Frontend on Vercel):
+    
